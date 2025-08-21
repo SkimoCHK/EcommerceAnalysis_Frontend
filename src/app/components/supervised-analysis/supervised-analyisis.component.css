@@ -1,0 +1,78 @@
+.supervised-container {
+  background: #f7fafc;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  max-width: 900px;
+  margin: 32px auto;
+}
+
+.supervised-header {
+  color: #4ECDC4;
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.stats-section {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  padding: 24px;
+  flex: 1;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 2em;
+  color: #45B7D1;
+  font-weight: bold;
+}
+
+.stat-label {
+  color: #888;
+  margin-top: 8px;
+}
+
+.feature-importance-section {
+  margin-top: 32px;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-item {
+  background: #eafaf1;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  color: #2d7a5f;
+  display: flex;
+  align-items: center;
+}
+
+.feature-key {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.prediction-rules-section {
+  margin-top: 32px;
+}
+
+.rule-item {
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  color: #555;
+}

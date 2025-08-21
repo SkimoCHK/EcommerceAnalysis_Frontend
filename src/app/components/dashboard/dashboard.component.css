@@ -1,0 +1,89 @@
+.dashboard-container {
+  background: #f5f8ff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  max-width: 1200px;
+  margin: 32px auto;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.dashboard-title {
+  color: #4ECDC4;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.stats-grid {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  padding: 24px;
+  flex: 1;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 2em;
+  color: #45B7D1;
+  font-weight: bold;
+}
+
+.stat-label {
+  color: #888;
+  margin-top: 8px;
+}
+
+.monthly-trends-section {
+  margin-top: 32px;
+}
+
+.monthly-trends-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 120px;
+  margin-bottom: 16px;
+}
+
+.month-bar {
+  background: #4ECDC4;
+  border-radius: 4px 4px 0 0;
+  width: 32px;
+  transition: background 0.2s;
+}
+
+.month-bar:hover {
+  background: #45B7D1;
+}
+
+.month-label {
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.segment-section {
+  margin-top: 32px;
+}
+
+.segment-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 16px;
+  min-width: 180px;
+  margin-bottom: 12px;
+}
